@@ -224,40 +224,39 @@ def google():
     print(VERDE + url + RESET)
 
 
-def instagram():
-    print("EM DESENVOLVIMENTO KKKKK")
-
-
 def sair():
     sys.exit()
 
 
 function = {
     "Google": google,
-    "Instagram": instagram,
     "Sair": sair
 }
 
 pastas = [
     "Google",
-    "Instagram",
     "Sair"
 ]
 
+def menu():
+    print(ROJO + """╔══════════════════════════════╗
+║          CyberBait           ║
+║       CYBER WANDERER         ║
+╚══════════════════════════════╝""" + RESET)
 
 load()
 iniciar_servidor()
 
 while True:
     print(AMARELO + "=" * 31)
-    print(ROJO + "CyberBait 1.0" + RESET)
-    print(ROJO + "FERRAMENTA EM DESENVOLVIMENTO" + RESET)
+    menu()
+    print(ROJO + "FERRAMENTA PARA ESTUDO DE FHISHING" + RESET)
 
     for i, pasta in enumerate(pastas):
         print(VERDE + f"[{i}] {pasta}" + RESET)
 
     try:
-        escolha = int(input("Escolha sua opção: "))
+        escolha = int(input( ROJO+"Escolha sua opção: "+RESET))
         nome = pastas[escolha]
         function[nome]()
 
