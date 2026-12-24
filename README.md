@@ -58,7 +58,7 @@ CyberBait/
 **1. Clone o repositório:**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/CyberBait.git
+git clone https://github.com/kennedy-0/CyberBait.git
 ```
 
 **2. Entre na pasta:**
