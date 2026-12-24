@@ -83,6 +83,10 @@ lt --port PORTA
 Ele vai gerar um endereço parecido com:                                                                                                 
 *https://nome-aleatorio.loca.lt*
 
+Sua rota será:
+
+https://nome-aleatorio.loca.lt/google
+--
 ## 💻 Como funciona
 
 Ao iniciar o programa, o usuário escolhe uma porta para o servidor HTTP.
