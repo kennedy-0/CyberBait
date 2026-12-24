@@ -84,7 +84,7 @@ Ele vai gerar um endereço parecido com:
 *https://nome-aleatorio.loca.lt*
 
 Sua rota será:                                                                                                                          
-*https://nome-aleatorio.loca.lt/google*
+*https://nome-aleatorio.loca.lt*
 --
 ## 💻 Como funciona
 
