@@ -70,7 +70,7 @@ cd CyberBait
 **3. Execute o projeto:**
 
 ```bash
-python main.py
+bash Insatall.sh
 ```
 ## LocalTunnel
 
