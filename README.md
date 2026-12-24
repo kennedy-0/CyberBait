@@ -79,12 +79,11 @@ sudo apt install nodejs npm -y
 sudo npm install -g localtunnel
 #executar tunnel
 lt --port PORTA
+#Ele vai gerar um endereço parecido com:
+https://nome-aleatorio.loca.lt
+#Sua rota será:
+#https://nome-aleatorio.loca.lt/google
 ```
-Ele vai gerar um endereço parecido com:                                                                                                 
-*https://nome-aleatorio.loca.lt*
-
-Sua rota será:                                                                                                                          
-*https://nome-aleatorio.loca.lt*
 --
 ## 💻 Como funciona
 
